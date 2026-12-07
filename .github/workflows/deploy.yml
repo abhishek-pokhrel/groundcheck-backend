@@ -1,7 +1,7 @@
 name: Deploy
 
 # Builds the Lambda image, pushes it to ECR and points the function at it.
-# Does nothing until the repository variables below are set (see docs/DEPLOY.md).
+# Does nothing until the repository variables below are set.
 on:
   push:
     branches: [main]
