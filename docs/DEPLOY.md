@@ -42,9 +42,13 @@ Build for x86_64 (the Lambda architecture), even on an Apple Silicon Mac:
 aws ecr get-login-password --region $AWS_REGION | \
   docker login --username AWS --password-stdin $ACCOUNT.dkr.ecr.$AWS_REGION.amazonaws.com
 docker build --provenance=false --platform linux/amd64 -t groundcheck-api .
-docker tag groundcheck-api $ACCOUNT.dkr.ecr.$AWS_REGION.amazonaws.com/$REPO:latest
-docker push $ACCOUNT.dkr.ecr.$AWS_REGION.amazonaws.com/$REPO:latest
+docker tag groundcheck-api ${ACCOUNT}.dkr.ecr.${AWS_REGION}.amazonaws.com/${REPO}:latest
+docker push ${ACCOUNT}.dkr.ecr.${AWS_REGION}.amazonaws.com/${REPO}:latest
 ```
+
+Keep the braces around `${REPO}`. In zsh, `$REPO:latest` is read as the `:l` lowercase
+modifier followed by `atest`, so the image gets tagged `groundcheck-apiatest` and the push
+creates a repository nobody is looking at.
 
 (The emulated amd64 build is slow on a Mac, 10+ minutes the first time. That is normal.)
 
@@ -63,7 +67,17 @@ aws lambda create-function --function-name $FN --package-type Image \
   --architectures x86_64 --memory-size 3008 --timeout 60 --region $AWS_REGION
 ```
 
-Settings that matter: **x86_64, 3008 MB, 60 s timeout**.
+Settings that matter: **x86_64, 3008 MB, 120 s timeout**.
+
+Measured on this function: **0.85 s warm, 29 s cold**, and the very first invocation after a
+new image is pushed took over 60 s because the worker also pulls the 1.2 GB image. Lambda
+caches that image per worker, but a brand new worker pays it again, so 60 s will time out
+occasionally. 120 s absorbs it; warm latency is unaffected because Lambda bills actual
+duration, not the limit.
+
+`INIT_REPORT ... Phase: init Status: timeout` in the logs is expected and harmless. Lambda
+caps the init phase at 10 s; loading two models exceeds that, so it re-runs initialisation
+inside the invocation, where it has the full function timeout.
 
 ## 4. Environment variables (set on Lambda, never in the image)
 
@@ -89,10 +103,20 @@ break browsers.
 
 ```bash
 aws lambda create-function-url-config --function-name $FN --auth-type NONE --region $AWS_REGION
+
+# BOTH statements are required, and they take different flags
 aws lambda add-permission --function-name $FN --statement-id public-url \
   --action lambda:InvokeFunctionUrl --principal "*" --function-url-auth-type NONE --region $AWS_REGION
+aws lambda add-permission --function-name $FN --statement-id public-url-invoke \
+  --action lambda:InvokeFunction --principal "*" --region $AWS_REGION
+
 aws lambda get-function-url-config --function-name $FN --query FunctionUrl --output text
 ```
+
+With only the first statement the URL answers **403**: *"Invoking a Function URL requires both
+the lambda:InvokeFunctionUrl and lambda:InvokeFunction permissions."* Note that
+`--function-url-auth-type` must be omitted from the second call; passing it fails with
+*"FunctionUrlAuthType is only supported for lambda:InvokeFunctionUrl action"*.
 
 That URL is the frontend's `VITE_API_BASE_URL` (the API lives under `/v1`).
 Check it: `curl <url>v1/health` (the first call after idle loads the models, 5-30 s).
