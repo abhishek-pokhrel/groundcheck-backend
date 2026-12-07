@@ -1,0 +1,22 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+  "model: loads the real ML models (slow, needs downloads)",
+  "db: talks to the real database via DATABASE_URL (rolled back, never commits)",
+  "e2e: real models + real database through the HTTP routes (commits, then cleans up)",
+]
+addopts = "-m 'not model and not db and not e2e'"
+
+[tool.coverage.run]
+source = ["app"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.File", "fastapi.Form", "fastapi.Query"]
