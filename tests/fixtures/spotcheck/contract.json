@@ -1,0 +1,167 @@
+[
+ {
+  "claim": "The contract starts with a 12-month initial term.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "It renews on its own for another 12 months unless someone gives notice at least 60 days beforehand.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "The customer has 30 days from the invoice date to pay.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Overdue payments are charged interest of 1.5% each month.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Fees can be raised once a year, by at most 5%.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Uptime is guaranteed at 99.9% every month.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Scheduled maintenance must be announced 48 hours ahead.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "The customer keeps ownership of its data.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Backups are made every day and kept for 30 days.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "After termination, data is deleted within 60 days.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Liability is capped at what the customer paid in the previous 12 months.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "A customer who ends the contract for convenience gets no refund of prepaid fees.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "The provider is not liable for indirect or consequential damages.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "The customer shall pay the monthly fee within 30 days of the invoice date.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "The initial term is 24 months.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Non-renewal notice must be given 30 days before the term ends.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Payment is due within 15 days of the invoice date.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Late payments accrue interest at 5% per month.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "The provider guarantees 99.99% uptime.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Scheduled maintenance can last up to 12 hours per month.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "The service credit for missed uptime is 50% of the monthly fee.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Backups are retained for 90 days.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "The customer may terminate for convenience with 30 days notice.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Prepaid fees are refunded when the customer terminates for convenience.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "The provider is liable for indirect and consequential damages.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "The provider owns all customer data.",
+  "label": "contradicted",
+  "kind": "swap"
+ },
+ {
+  "claim": "The provider offers 24/7 phone support.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Disputes are resolved by arbitration in New York.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "The customer may not resell the service.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Data is stored in servers located in Europe.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "The provider must carry cyber insurance.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "The agreement is governed by the laws of Delaware.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Give written notice of non-renewal at least 60 days before the term ends.",
+  "label": "supported",
+  "kind": "instruction"
+ }
+]

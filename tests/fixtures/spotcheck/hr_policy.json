@@ -1,0 +1,207 @@
+[
+ {
+  "claim": "Full-time staff earn twenty days of vacation each year.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Part-timers get vacation pro-rated by the hours they are scheduled to work.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "You need your manager to approve vacation before it starts.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Up to five unused vacation days can roll over into next year.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Days carried over expire after March 31.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Staff get ten paid sick days annually.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "A doctor's note is needed if you are off sick for three days in a row.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Parents who have a baby or adopt can take 16 weeks of paid leave.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "You can work from home as many as three days a week if your manager agrees.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Meals while travelling are covered up to $60 a day.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Receipts are needed for any expense over $25.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Laptops get replaced every three years.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Lost or stolen equipment has to be reported to IT within 24 hours.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Employees may carry over a maximum of five unused vacation days into the following calendar year.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "Alcohol is not reimbursable.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "Expense reports must be submitted within 30 days of the expense date.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "You can carry over up to 10 unused vacation days.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Carried-over days must be used by June 30.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Employees receive 15 paid sick days each year.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "A medical certificate is required for any absence of one day.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Parental leave is 12 weeks long.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Employees may work remotely five days per week.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Expense reports are due within 60 days.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Laptops are replaced every five years.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Receipts are only required for expenses above $100.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Alcohol is reimbursable up to $20 per drink.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "The company reimburses home internet costs.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Unused sick days carry over to the next year.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Flights must always be booked in business class.",
+  "label": "contradicted",
+  "kind": "swap"
+ },
+ {
+  "claim": "Employees receive a bonus at the end of the year.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "The company offers free parking to all staff.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Part-time employees are not eligible for parental leave.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Remote workers receive a monthly stipend for coffee.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "New hires get three extra vacation days in their first year.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Employees must wear a uniform in the office.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Overtime is paid at one and a half times the normal rate.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Submit your vacation request in the HR portal at least ten working days in advance.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Report lost equipment to IT within 24 hours.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Book flights in economy class unless the flight is longer than six hours.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Give your manager at least 30 days written notice before parental leave begins.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Return all equipment on your last working day.",
+  "label": "supported",
+  "kind": "instruction"
+ }
+]
