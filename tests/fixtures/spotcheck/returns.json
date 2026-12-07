@@ -1,0 +1,187 @@
+[
+ {
+  "claim": "Unused products can be returned for a full refund up to 30 days after delivery.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Products must be sent back in their original packaging.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Customers pay the postage unless the item is faulty.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Gift cards cannot be returned.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Refunds go back to the original payment method within 7 business days of receipt.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "If you paid with a gift card, you get store credit instead of money back.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Laptops are covered by a two-year limited warranty.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Phones and tablets have a warranty of one year.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Water damage is not covered by the warranty.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Batteries have six months of coverage.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "You need proof of purchase and the serial number to make a claim.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Warranty claims can be filed online.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Repairs generally take between 10 and 15 business days.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "An unrepairable product gets replaced by a similar model.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Clearance sales are not eligible for price matching.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Opened software, gift cards and custom-made items cannot be returned.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "The warranty covers manufacturing defects only.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "Products can be returned within 60 days of delivery.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Laptops carry a three-year warranty.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Refunds are issued within 3 business days.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Batteries are covered for two years.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Phones have a two-year warranty.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Repairs usually take 2 to 3 days.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Price matching requests must be made within 30 days of purchase.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Accidental damage is covered by the warranty.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Return shipping is always paid by the customer.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Opened software can be returned.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Marketplace sales are eligible for price matching.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Customers can exchange products for a different colour.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Free shipping is offered on orders over $50.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Extended warranties are available for purchase.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "The company has stores in three countries.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Refunds for custom-made items are issued as store credit.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Warranty claims for stolen devices require a police report.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Provide proof of purchase and the serial number when making a warranty claim.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Ask for a price match within 14 days of purchase.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Call support between 9:00 and 17:00, Monday to Friday.",
+  "label": "supported",
+  "kind": "instruction"
+ }
+]

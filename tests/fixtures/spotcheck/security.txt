@@ -1,0 +1,19 @@
+Information Security Policy
+
+1. Passwords
+Passwords must be at least 12 characters long and include a mix of letters, numbers and symbols. Passwords expire every 90 days. Employees must not reuse their last 5 passwords. Password managers approved by IT may be used to store passwords.
+
+2. Multi-factor authentication
+Multi-factor authentication is mandatory for email, the VPN and all admin accounts. Hardware keys are issued to administrators. Text message codes are not allowed as a second factor.
+
+3. Devices
+All company laptops must use full-disk encryption. Personal devices may access email only through the approved mobile app and must have a screen lock of 5 minutes or less. Lost devices must be reported to the security team immediately, and no later than 4 hours after discovery.
+
+4. Data handling
+Confidential data must not be sent to personal email accounts. Files classified as restricted may only be shared with named recipients. USB storage devices are blocked by default; exceptions require written approval from the security team.
+
+5. Incidents
+Suspected phishing emails should be reported with the Report Phish button. The security team acknowledges reports within 1 business day. Serious incidents are escalated to the CISO within 24 hours.
+
+6. Training
+All employees must complete security awareness training each year. New hires complete it within their first 30 days. Failure to complete training results in account suspension after a 14-day grace period.

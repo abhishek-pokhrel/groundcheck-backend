@@ -1,0 +1,182 @@
+[
+ {
+  "claim": "Passwords need at least 12 characters, mixing letters, numbers and symbols.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Passwords have to be changed every 90 days.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "You cannot reuse any of your last five passwords.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "IT-approved password managers are allowed.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "MFA is required for email, the VPN and admin accounts.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Administrators get hardware keys.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "SMS codes cannot be used as a second factor.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Company laptops must have full-disk encryption.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Personal phones can reach email only via the approved mobile app.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Lost devices must be reported within 4 hours of discovery.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "USB drives are blocked unless the security team approves in writing.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Reports of suspected phishing get a response within one business day.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Serious incidents reach the CISO within a day.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "New hires must finish security training in their first 30 days.",
+  "label": "supported",
+  "kind": "paraphrase"
+ },
+ {
+  "claim": "Confidential data must not be sent to personal email accounts.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "Text message codes are not allowed as a second factor.",
+  "label": "supported",
+  "kind": "quote"
+ },
+ {
+  "claim": "Passwords must be at least 8 characters long.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Passwords expire every 30 days.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Employees must not reuse their last 10 passwords.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Personal devices may use a screen lock of up to 15 minutes.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Lost devices may be reported up to a week after discovery.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Serious incidents are escalated to the CISO within 72 hours.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "New hires have 90 days to finish training.",
+  "label": "contradicted",
+  "kind": "number"
+ },
+ {
+  "claim": "Text message codes are an accepted second factor.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Multi-factor authentication is optional for the VPN.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Confidential data may be sent to personal email accounts.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "USB storage devices are allowed by default.",
+  "label": "contradicted",
+  "kind": "negation"
+ },
+ {
+  "claim": "Employees receive a bonus for reporting phishing.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Visitors must wear a badge in the office.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Backups are stored off-site.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Penetration tests are carried out every quarter.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Employees may not use public wifi for work.",
+  "label": "not_found",
+  "kind": "absent"
+ },
+ {
+  "claim": "Report suspected phishing emails with the Report Phish button.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Report lost devices to the security team immediately.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Do not send confidential data to personal email accounts.",
+  "label": "supported",
+  "kind": "instruction"
+ },
+ {
+  "claim": "Complete the security awareness training every year.",
+  "label": "supported",
+  "kind": "instruction"
+ }
+]

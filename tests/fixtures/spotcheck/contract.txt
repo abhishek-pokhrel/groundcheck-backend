@@ -1,0 +1,19 @@
+Service Agreement - Cloudline Hosting
+
+1. Term
+This agreement begins on the effective date and continues for an initial term of 12 months. It renews automatically for successive terms of 12 months unless either party gives written notice of non-renewal at least 60 days before the end of the current term.
+
+2. Fees
+The customer shall pay the monthly fee within 30 days of the invoice date. Late payments accrue interest at 1.5% per month. The provider may increase fees once per year with 90 days notice, by no more than 5%.
+
+3. Availability
+The provider guarantees 99.9% monthly uptime, excluding scheduled maintenance. Scheduled maintenance will be announced at least 48 hours in advance and will not exceed 4 hours per month. If uptime falls below 99.9%, the customer receives a service credit of 10% of the monthly fee.
+
+4. Data
+The customer retains all rights to its data. The provider shall back up customer data daily and retain backups for 30 days. Upon termination the provider will delete customer data within 60 days.
+
+5. Termination
+Either party may terminate for material breach if the breach is not remedied within 30 days of written notice. The customer may terminate for convenience with 90 days written notice, but no refund of prepaid fees will be given.
+
+6. Liability
+The provider's total liability is limited to the fees paid in the 12 months before the claim. The provider is not liable for indirect or consequential damages.
