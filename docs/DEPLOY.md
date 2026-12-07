@@ -4,11 +4,26 @@ One-time setup (about 20 minutes), then every merge to `main` deploys by itself
 (`.github/workflows/deploy.yml`). Replace the values in `<angle brackets>`.
 
 ```bash
-export AWS_REGION=<ca-central-1>        # one region for everything
-export ACCOUNT=<123456789012>
+export AWS_REGION=us-east-2             # see "Region is not a free choice" below
+export ACCOUNT=817246596436
 export REPO=groundcheck-api
 export FN=groundcheck-api
 ```
+
+## Region is not a free choice
+
+This AWS account sits in an Organization whose service control policies allow ECR and
+Lambda in **us-east-2 only**. Every other region we tried returns:
+
+```
+AccessDeniedException ... with an explicit deny in a service control policy:
+arn:aws:organizations::432039286318:policy/o-9l9bf85n32/service_control_policy/p-sjce4gyo
+```
+
+The deny applies to every principal in the account, including roles with
+`AdministratorAccess`, because an SCP sits above IAM. Confirmed denied: us-east-1,
+ca-central-1, us-west-2, eu-west-1, ap-northeast-1, ap-northeast-2. If a command fails
+with that error, check `$AWS_REGION` before anything else.
 
 ## 1. ECR repository (keeps the last 3 images)
 
@@ -60,6 +75,10 @@ aws lambda update-function-configuration --function-name $FN --region $AWS_REGIO
   --environment 'Variables={DATABASE_URL=<pooler url>,SUPABASE_URL=https://<ref>.supabase.co,ALLOWED_ORIGINS=http://localhost:5173\,https://<vercel-app>.vercel.app}'
 ```
 
+Keep the `\,` escapes. `ALLOWED_ORIGINS` holds several URLs, and an unescaped comma makes
+the CLI split the value into separate environment variables, so the app silently sees only
+the first origin and browsers get a CORS failure that looks like a code bug.
+
 (`TOP_K`, thresholds and model names have defaults. Add `SUPABASE_JWT_SECRET` only if the
 project still uses the legacy HS256 secret.)
 
@@ -94,7 +113,7 @@ Create a role `groundcheck-deploy` trusted by that provider and restricted to th
   "Action": "sts:AssumeRoleWithWebIdentity",
   "Condition": {
     "StringEquals": {"token.actions.githubusercontent.com:aud": "sts.amazonaws.com"},
-    "StringLike": {"token.actions.githubusercontent.com:sub": "repo:aryal31/groundcheck-backend:ref:refs/heads/main"}
+    "StringLike": {"token.actions.githubusercontent.com:sub": "repo:abhishek-pokhrel/groundcheck-backend:ref:refs/heads/main"}
   }}]}
 ```
 
@@ -109,7 +128,7 @@ Then in GitHub: repo **Settings, Secrets and variables, Actions, Variables**:
 | Variable | Value |
 |---|---|
 | `AWS_ROLE_ARN` | ARN of `groundcheck-deploy` |
-| `AWS_REGION` | e.g. `ca-central-1` |
+| `AWS_REGION` | `us-east-2` (the only allowed region) |
 | `ECR_REPOSITORY` | `groundcheck-api` |
 | `LAMBDA_FUNCTION_NAME` | `groundcheck-api` |
 
